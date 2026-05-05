@@ -10,6 +10,9 @@
 インフラは Terraform で管理され、フロントエンドは React で構築されています。
 
 ## 🏗️ アーキテクチャ
+![AWS Architecture](./images/aws-architecture.png)
+
+
 ## 🧪 API エンドポイント
 
 **Base URL**: `https://5vp7442wti.execute-api.ap-northeast-1.amazonaws.com/prod`
